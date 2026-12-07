@@ -1,0 +1,75 @@
+body {
+    font-family: Arial, sans-serif;
+}
+container {
+  width: 1100px;
+  margin: 20px auto;
+  border: 1px solid blue;
+}
+
+.header {
+  display : flex ;
+  padding : 20px auto;
+  border : 1px solid blue;
+}
+
+.header h2 {
+    width: 300px;
+    border-bottom: 2px solid black;
+
+}
+
+.menu a {
+  margin-left: 20px;
+  color: steelblue;
+  text-decoration: none;
+}
+
+.content {
+  display: flex;
+}
+
+.product {
+  width: 300px;
+  padding: 15px;
+}
+
+.product img {
+  width: 100%;
+  height: 330px;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.old {
+  text-decoration: line-through;
+  font-weight: bold;
+}
+
+button {
+  background: indianred;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+}
+
+.banner {
+  flex: 1;
+  background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url("image/h1.png");
+  background-size: cover;
+  background-position: center;
+  color: white;
+  text-align: center;
+  padding-top: 200px;
+}
+
+.banner a {
+  display: inline-block;
+  background: red;
+  color: white;
+  padding: 20px 50px;
+  text-decoration: none;
+}
